@@ -12,7 +12,7 @@ DrivEPM is a collection of VBA modules created to sync Microsoft Project Objects
 [Starting guide on Google Worksheets API](https://developers.google.com/sheets/guides/concepts)
 
 # jObject module class
-[How to Use cJobject](http://ramblings.mcpher.com/Home/excelquirks/json/howcjobject) is an important lecture to contribute with us too.
+[How to Use cJobject](http://ramblings.mcpher.com/Home/excelquirks/json/howcjobject) is an important lecture to contribute with us too. And this nice work from Mcpher [Using the Google Sheets V4 API from VBA to integrate Sheets and Excel](http://ramblings.mcpher.com/Home/excelquirks/exceldocsintegration/excelsheetsv4)
 
 
 
