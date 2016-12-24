@@ -1,4 +1,3 @@
-**Essentials**
 * [Home](Home)
 * [References](References)
 * [Documentation](Documentation)
