@@ -1,5 +1,4 @@
-The Project information that are syncronized so far with DrivEPM
-# Project Table
+
 Holds information about the Project Object as described in [Project Object at Project 2013 VBA reference](https://msdn.microsoft.com/en-us/library/office/ff864847.aspx)   
 
 
