@@ -1,9 +1,5 @@
+Task Fields that are syncronized so far with DrivEPM
 # Tasks Table
-# Table of contents
-
-
-[[_TOC_]]
-
-# 
-Task Fields that are syncronized so far with DrivEPM is:
-* Task Name
+| Spreadsheet             | Project                 | Readonly | Technical Documentation                                                                        |
+|-------------------------|-------------------------|----------|------------------------------------------------------------------------------------------------|
+|Task Name                |                         | No       | [Task.Name Property (Project)|[https://msdn.microsoft.com/en-us/library/office/ff861965.aspx]] |
