@@ -1,7 +1,7 @@
-Essentials
+**Essentials**
 * [Home](Home)
 * [References](References)
 
-[Documentation](Documentation)
+**[Documentation](Documentation)**
 * [Project Table](Project Table)
 * [Tasks Table](Tasks Table)
