@@ -5,19 +5,19 @@ Holds information about the Project Object as described in [Project Object at Pr
 
 | Spreadsheet              | Project                   | Readonly | Technical Documentation                                                                                      |
 |--------------------------|---------------------------|----------|--------------------------------------------------------------------------------------------------------------|
-|ID                        | ID                        | Yes      | [Project.ID Property](https://msdn.microsoft.com/en-us/library/office/ff867032.aspx)                         |
-|UniqueID                  | UniqueID                  | Yes      | [Project.UniqueID Property](https://msdn.microsoft.com/en-us/library/office/ff866294.aspx)                   |
-|FullName                  | FullName                  | Yes      | [Project.FullName Property](https://msdn.microsoft.com/en-us/library/office/ff866126.aspx)                   |
-|Name                      | Name                      | Yes      | [Project.Name Property](https://msdn.microsoft.com/en-us/library/office/ff865171.aspx)                       |
-|Path                      | Path                      | Yes      | [Project.Path Property](https://msdn.microsoft.com/en-us/library/office/ff863758.aspx)                       |
-|CodeName                  | CodeName                  | Yes      | [Project.CodeName Property](https://msdn.microsoft.com/en-us/library/office/ff864376.aspx)                   |
+|ID (1)                    | ID                        | Yes      | [Project.ID Property](https://msdn.microsoft.com/en-us/library/office/ff867032.aspx)                         |
+|UniqueID (1)              | UniqueID                  | Yes      | [Project.UniqueID Property](https://msdn.microsoft.com/en-us/library/office/ff866294.aspx)                   |
+|FullName (1)              | FullName                  | Yes      | [Project.FullName Property](https://msdn.microsoft.com/en-us/library/office/ff866126.aspx)                   |
+|Name (1)                  | Name                      | Yes      | [Project.Name Property](https://msdn.microsoft.com/en-us/library/office/ff865171.aspx)                       |
+|Path (1)                  | Path                      | Yes      | [Project.Path Property](https://msdn.microsoft.com/en-us/library/office/ff863758.aspx)                       |
+|CodeName (1)              | CodeName                  | Yes      | [Project.CodeName Property](https://msdn.microsoft.com/en-us/library/office/ff864376.aspx)                   |
 |ProjectNotes              | ProjectNotes              | No       | [Project.ProjectNotes Property](https://msdn.microsoft.com/en-us/library/office/ff861734.aspx)               |
 |StatusDate                | StatusDate                | No       | [Project.StatusDate Property](https://msdn.microsoft.com/en-us/library/office/ff862560.aspx)                 |
 |ProjectStart              | ProjectStart              | No       | [Project.ProjectStart Property](https://msdn.microsoft.com/en-us/library/office/ff867428.aspx)               |
 |CurrentDate               | CurrentDate               | No       | [Project.CurrentDate Property](https://msdn.microsoft.com/en-us/library/office/ff860386.aspx)                |
-|CreationDate              | CreationDate              | Yes      | [Project.CreationDate Property](https://msdn.microsoft.com/en-us/library/office/ff864277.aspx)               |
+|CreationDate (1)          | CreationDate              | Yes      | [Project.CreationDate Property](https://msdn.microsoft.com/en-us/library/office/ff864277.aspx)               |
 |ProjectFinish             | ProjectFinish             | No       | [Project.ProjectFinish Property](https://msdn.microsoft.com/en-us/library/office/ff868156.aspx)              |
-|RevisionNumber            | RevisionNumber            | Yes      | [Project.RevisionNumber Property](https://msdn.microsoft.com/en-us/library/office/ff860897.aspx)             |
+|RevisionNumber (1)        | RevisionNumber            | Yes      | [Project.RevisionNumber Property](https://msdn.microsoft.com/en-us/library/office/ff860897.aspx)             |
 |DisplayProjectSummaryTask | DisplayProjectSummaryTask | No       | [Project.DisplayProjectSummaryTask Property](https://msdn.microsoft.com/en-us/library/office/ff862927.aspx)  |
 |YearLabelDisplay          | YearLabelDisplay          | No       | [Project.YearLabelDisplay Property](https://msdn.microsoft.com/en-us/library/office/ff866163.aspx)           |
 |MonthLabelDisplay         | MonthLabelDisplay         | No       | [Project.MonthLabelDisplay Property](https://msdn.microsoft.com/en-us/library/office/ff867725.aspx)          |
@@ -32,3 +32,5 @@ Holds information about the Project Object as described in [Project Object at Pr
 |HoursPerWeek              | HoursPerWeek              | No       | [Project.HoursPerWeek Property](https://msdn.microsoft.com/en-us/library/office/ff867949.aspx)               |
 |ScheduleFromStart         | ScheduleFromStart         | No       | [Project.ScheduleFromStart Property](https://msdn.microsoft.com/en-us/library/office/ff867530.aspx)          |
 
+Notes  
+(1) Project Identification that is read only will not be sincronized, it will just show from which file last sync occurred.
