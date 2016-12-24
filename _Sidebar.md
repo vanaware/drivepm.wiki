@@ -1,5 +1,6 @@
 * [Home](Home)
 * [References](References)
 * [Documentation](Documentation)
-    * [Project Table](Project Table)
-    * [Tasks Table](Tasks Table)
+    * [Tables Sincronized](Documentation#tables)
+        * [Project Table](Project Table)
+        * [Tasks Table](Tasks Table)
