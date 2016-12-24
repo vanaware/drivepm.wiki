@@ -1,7 +1,7 @@
 Essentials
-* [[Home]]
-* [[References]]
+* [Home]
+* [References]
 
-[[Documentation]]
-* [[Project Table]]
-* [[Tasks Table]]
+[Documentation]
+* [Project Table]
+* [Tasks Table]
