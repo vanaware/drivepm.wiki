@@ -1,4 +1,4 @@
-Here are basic instructions on how to use DrivEPM
+Here are basic instructions on how to setup DrivEPM
 
 1. <a href="#oauth2">OAUTH2 Authorization</a>
 2. <a href="#sheet">Create Google Drive Sheet</a>
@@ -9,7 +9,7 @@ Here are basic instructions on how to use DrivEPM
 <a name="oauth2" />
 # OAUTH2 Authorization
 
-1. Go to [Google Developer Console](https://console.developers.google.com) to create an Project  
+1. Go to [Google Developer Console](https://console.developers.google.com) to create an Cloud Project  
     
 	[[images/google_project.png]]    
 	
@@ -81,3 +81,10 @@ Here are basic instructions on how to use DrivEPM
 9. Before first use you must execute VBA macro "RunOnce()"     
 
 	[[images/google_oauthstep.png]]    
+	
+	This VBA code will save OAUTH Authorization token into windows registry, so after first run and for security reasons you may remove these OAUTH ID and secret lines from "drivEPM.config".   
+	
+	"drivEPM.config" will just look like this:    
+    
+	> "SheetID","16NkAiBXX-x6UTBBtiwsA8i8caUz3crak6eSBpgALmWE"   
+	
