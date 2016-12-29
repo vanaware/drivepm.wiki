@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Instalation](Instalation)
 * [References](References)
 * [Documentation](Documentation)
     * [Tables Sincronized](Documentation#tables)
