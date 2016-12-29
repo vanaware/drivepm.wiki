@@ -43,11 +43,21 @@ Here are basic instructions on how to use DrivEPM
 	
 	These information above are just an example, you must use your own data.    
 	
-6. Open project file with macros enabled and at VBA for application references add these: Microsoft Internet Controls, Microsoft XML    
+6. Open project file with macros enabled and at VBA for application references add these:   
+    * Microsoft Internet Controls and
+	* Microsoft XML    
     
-7. Add classes: cBrowser, cJobject, cOauth2, cProject, cSheetsV4 and cStringChunker    
+7. Add classes:   
+    * cBrowser, 
+	* cJobject, 
+	* cOauth2, 
+	* cProject, 
+	* cSheetsV4 and 
+	* cStringChunker    
     
-8. Add modules: functions, drivEPM    
+8. Add modules:   
+    * functions and
+	* drivEPM    
     
 9. Before first use you must execute VBA macro "RunOnce()"     
 
