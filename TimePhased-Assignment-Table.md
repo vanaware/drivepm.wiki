@@ -14,8 +14,9 @@ Holds information about Assignment TimeScaleValue Object as described in [TimeSc
 |TimeScaleUnit                    | TimeScaleData.TimeScaleUnit | Yes      | [PjTimescaleUnit Enumeration](https://msdn.microsoft.com/en-us/library/office/ff861160.aspx) [Assignment.TimeScaleData Method](https://msdn.microsoft.com/en-us/library/office/ff868163.aspx) |
 |Value                            | TimeScaleValue.Value        | No       | [TimeScaleValue.Value Property](https://msdn.microsoft.com/en-us/library/office/ff861989.aspx)               |
 
-Information of TimeScaleValue is acquired using Assignment.TimeScaleData Method as described in [Assignment.TimeScaleData Method at Project 2013 VBA reference](https://msdn.microsoft.com/en-us/library/office/ff868163.aspx)
-Parameters used within Assignment.TimeScaleData Method are:    
+Information of TimeScaleValue is acquired using Assignment.TimeScaleData Method as described in [Assignment.TimeScaleData Method at Project 2013 VBA reference](https://msdn.microsoft.com/en-us/library/office/ff868163.aspx).    
+
+Parameters used within [Assignment.TimeScaleData Method](https://msdn.microsoft.com/en-us/library/office/ff868163.aspx) are:    
 
 | Name                     | Description                                    |
 |--------------------------|------------------------------------------------|
@@ -25,7 +26,7 @@ Parameters used within Assignment.TimeScaleData Method are:
 | TimeScaleUnit            | PjTimescaleUnit.pjTimescaleMonths = 2 (Months) |
 | Count                    | Default value of 1                             |
 
-Currently The following PjAssignmentTimescaledData Types are Used:   
+Currently only the following [PjAssignmentTimescaledData types](https://msdn.microsoft.com/en-us/library/office/ff866800.aspx) are used:   
 
 | Enumeration Name                         | Number   |
 |------------------------------------------|----------|
@@ -39,3 +40,4 @@ Currently The following PjAssignmentTimescaledData Types are Used:
 | pjAssignmentTimescaledBaselineCost       | 32       |
 | pjAssignmentTimescaledBudgetCost         | 670      |
 | pjAssignmentTimescaledBaselineBudgetCost | 674      |
+
