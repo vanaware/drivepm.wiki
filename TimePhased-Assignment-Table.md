@@ -15,7 +15,8 @@ Holds information about Assignment TimeScaleValue Object as described in [TimeSc
 |Value                            | TimeScaleValue.Value        | No       | [TimeScaleValue.Value Property](https://msdn.microsoft.com/en-us/library/office/ff861989.aspx)               |
 
 Information of TimeScaleValue is acquired using Assignment.TimeScaleData Method as described in [Assignment.TimeScaleData Method at Project 2013 VBA reference](https://msdn.microsoft.com/en-us/library/office/ff868163.aspx)
-Parameters used within Assignment.TimeScaleData Method are:
+Parameters used within Assignment.TimeScaleData Method are:    
+
 | Name                     | Description                                    |
 |--------------------------|------------------------------------------------|
 | StartDate                | Using value of ProjectSummaryTask.start        |
@@ -24,7 +25,8 @@ Parameters used within Assignment.TimeScaleData Method are:
 | TimeScaleUnit            | PjTimescaleUnit.pjTimescaleMonths = 2 (Months) |
 | Count                    | Default value of 1                             |
 
-Currently The following PjAssignmentTimescaledData Types are Used:
+Currently The following PjAssignmentTimescaledData Types are Used:   
+
 | Enumeration Name                         | Number   |
 |------------------------------------------|----------|
 | pjAssignmentTimescaledWork               | 8        |
@@ -37,8 +39,3 @@ Currently The following PjAssignmentTimescaledData Types are Used:
 | pjAssignmentTimescaledBaselineCost       | 32       |
 | pjAssignmentTimescaledBudgetCost         | 670      |
 | pjAssignmentTimescaledBaselineBudgetCost | 674      |
-
-
-
-
-
